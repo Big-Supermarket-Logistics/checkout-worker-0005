@@ -1,0 +1,7 @@
+{
+  "name": "biblioteca",
+  "version": "1.0.0",
+  "description": "Biblioteca sintética gerada pelo GhEnterpriseSeed",
+  "main": "src/index.js",
+  "license": "MIT"
+}
